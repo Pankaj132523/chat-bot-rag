@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+# Virtual env
+venv/
+.env
+
+# macOS
+.DS_Store
+
+# Chroma DB storage
+data/chroma/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Cache
+.cache/
