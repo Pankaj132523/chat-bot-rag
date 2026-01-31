@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+requests
+beautifulsoup4
+python-dotenv
+regex
+numpy
+google-genai 
+chromadb
+pydantic
